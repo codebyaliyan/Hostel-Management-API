@@ -1,0 +1,7 @@
+# Use this workspace to collaborate
+workspace:
+  id: f7635f4c-49d5-422b-bfc0-ee8720e785c6
+
+localResources:
+  collections:
+    - ../Hostel_API.postman_collection.json
